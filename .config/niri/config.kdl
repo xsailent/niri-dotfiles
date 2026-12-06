@@ -652,5 +652,5 @@ binds {
 
     Mod+Z { spawn "Telegram"; }
     Mod+P { spawn "dolphin"; }
-    Mod+C { spawn "firefox"; }
+    Mod+C { spawn "helium"; }
 }
