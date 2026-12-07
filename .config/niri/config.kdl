@@ -274,7 +274,7 @@ spawn-at-startup "waybar"
 
 spawn-at-startup "xwayland-sattelite"
 
-spawn-sh-at-startup "swaybg -i ~/.config/niri/wallpapers/wall.jpg"
+spawn-sh-at-startup "swaybg -i ~/.walls/wallhaven-exkqk8_1920x1080.png"
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"
