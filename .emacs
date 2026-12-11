@@ -15,6 +15,10 @@
 (setq global-auto-revert-non-file-buffers t)
 (setq dired-auto-revert-buffer t)
 
+(require 'package)
+(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
+(package-initialize)
+
 ;; C-s — сохранить файл
 ;; (global-set-key (kbd "C-s") 'save-buffer)
 
