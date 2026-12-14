@@ -47,5 +47,7 @@ command = { program = "paplay", args = ["/usr/share/sounds/freedesktop/stereo/di
 [terminal]
 
 [terminal.shell]
+# If you want use tmux
+#program = "/usr/bin/tmux"
 program = "/usr/bin/fish"  
 args = ["--login"]         
